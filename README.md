@@ -8,6 +8,15 @@ Statistical investigation of the Brazilian Olist e-commerce dataset (2016–2018
 
 ---
 
+## Key Insights
+
+- Black Friday added ~2,500 orders beyond organic growth
+- November effect is statistically significant (p = 0.005)
+- Delivery times are systematically overestimated by ~11 days
+- Logistics strategy likely follows “under-promise, over-deliver”
+
+---
+
 ## Business questions
 
 **1. Does Black Friday actually matter, statistically?**
@@ -95,7 +104,3 @@ For an e-commerce platform in the Brazilian market:
 ## Dataset
 
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) — available on Kaggle.
-
----
-
-*Business logic, SQL architecture, and statistical methodology are of my complete independent authorship. AI tools were used strictly as a productivity assistant for code refactoring and documentation translation.*
