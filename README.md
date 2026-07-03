@@ -104,3 +104,8 @@ For an e-commerce platform in the Brazilian market:
 ## Dataset
 
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) — available on Kaggle.
+
+---
+## License
+
+Code: licensed under the MIT License.
